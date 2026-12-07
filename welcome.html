@@ -16,10 +16,29 @@
             text-decoration: none;
             border:none;
         }
-
+        @keyframes spin {
+            from {transform:rotate(0deg);}
+            to {transform:rotate(360deg);}
+        }
+        #thelogo {
+            animation: spin 520s infinite linear;
+            filter: invert(1.0);
+            position:absolute;
+            left: 25%;
+            top: -30px;
+            height: 150%;
+            z-index: -10;
+            opacity: 15%;
+        }
+        h1 {
+            padding-top: 40px;
+        }
     </style>
 </head>
 <body>
 <h1>Welcome to SYN Shop</h1>
+
+<img class="inner" id="thelogo" src="logo.svg?cache-bust-Dec-2026">
+
 </body>
 </html>

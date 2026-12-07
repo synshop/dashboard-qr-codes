@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="">
+<html lang="en">
 <head>
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type">
-    <meta content="utf-8" http-equiv="refresh">
     <title>SYN Shop Kiosk</title>
+    <meta charset="utf-8" />
     <style media="screen">
 
         body, a {
@@ -34,18 +34,18 @@
 
         #weatherDash {
             width: 48%;
-            height: 510px;
+            height: 570px;
             float: left;
             overflow-y: hidden;
         }
-        #logoDash {
-            height: 610px;
+        #fobbing {
+            height: 910px;
             width: 48%;
             float: left;
             overflow-y: hidden;
             font-family: Helvetica,serif;
         }
-        #eventDash {
+        #hours-qr {
             width: 45%;
             float: right;
             height: 890px;
@@ -66,23 +66,23 @@
             height: 1070px;
             overflow-y: hidden;
         }
-        #WelcomeDash {
-            margin-top: 200px;
+        #welcome-text {
+            margin-top: 0px;
             margin-bottom: 100px;
             width: 100%;
             float: right;
-            height: 470px;
+            height: 670px;
             overflow-y: hidden;
         }
     </style>
 </head>
 <body>
-<iframe id="WelcomeDash" src="welcome.html?2" scrolling="no"></iframe>
-<iframe id="flightAwareDash" src="https://flightaware.synshop.net/?2" scrolling="no"></iframe>
-<iframe id="eventDash" src="hours-qr-codes.html?2" scrolling="no"></iframe>
-<iframe id="weatherDash" src="/?2" scrolling="no"></iframe>
-<iframe id="logoDash" src="/member_fobbing/?2" scrolling="no" class="invert"></iframe>
-<iframe id="homeAssDash" src="https://ha.synshop.net/dashboard-test/0?2" ></iframe>
+<iframe title="welcome-text" id="welcome-text" src="./welcome.html?2" scrolling="no"></iframe>
+<iframe title="flight-aware" id="flightAwareDash" src="https://flightaware.synshop.net/?2" scrolling="no"></iframe>
+<iframe title="hours-qr" id="hours-qr" src="hours-qr-codes.html?2" scrolling="no"></iframe>
+<iframe title="weather" id="weatherDash" src="/?2" scrolling="no"></iframe>
+<iframe title="fobbing" id="fobbing" src="/member_fobbing/?2" scrolling="no" class="invert"></iframe>
+<iframe title="home-ass" id="homeAssDash" src="https://ha.synshop.net/dashboard-test/0?2" ></iframe>
 
 </body>
 </html>
