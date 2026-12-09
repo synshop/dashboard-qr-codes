@@ -31,23 +31,21 @@
         .invert img {
             width: 50%;
         }
-
         #weatherDash {
             width: 48%;
-            height: 680px;
+            height: 534px;
             float: left;
-            overflow-y: hidden;
         }
-        #fobbing {
-            height: 1200px;
-            width: 48%;
+        #fobbing-events {
+            height: 1900px;
+            width: 48.5%;
             float: right;
             font-family: Helvetica,serif;
         }
         #hours-qr {
-            width: 100%;
-            float: right;
-            height: 600px;
+            width: 48%;
+            float: left;
+            height: 767px;
         }
         #homeAssDash {
             width: 43%;
@@ -57,28 +55,26 @@
         }
         #flightAwareDash {
             margin-top: -100px;
-            margin-bottom: 100px;
+            margin-bottom: 40px;
             width: 100%;
             float: right;
             height: 1070px;
-            overflow-y: hidden;
         }
         #welcome-text {
-            margin-top: 0px;
+            margin-top: -40px;
             margin-bottom: 100px;
             width: 100%;
             float: right;
-            height: 670px;
-            overflow-y: hidden;
+            height: 570px;
         }
     </style>
 </head>
 <body>
-<iframe title="welcome-text" id="welcome-text" src="./welcome.html?2" scrolling="no"></iframe>
-<iframe title="flight-aware" id="flightAwareDash" src="https://flightaware.synshop.net/?2" scrolling="no"></iframe>
-<iframe title="hours-qr" id="hours-qr" src="hours-qr-codes.html?2" scrolling="no"></iframe>
-<iframe title="weather" id="weatherDash" src="/?2" scrolling="no"></iframe>
-<iframe title="fobbing" id="fobbing" src="/member_fobbing/?2" scrolling="no" class="invert"></iframe>
+<iframe title="welcome-text" id="welcome-text" src="./welcome.html?2" ></iframe>
+<iframe title="flight-aware" id="flightAwareDash" src="https://flightaware.synshop.net/?2" ></iframe>
+<iframe title="fobbing-and-events" id="fobbing-events" src="/member_fobbing/?2"  class="invert"></iframe>
+<iframe title="weather" id="weatherDash" src="/?2" ></iframe>
+<iframe title="hours-qr" id="hours-qr" src="hours-qr-codes.html?2" ></iframe>
 <iframe title="home-ass" id="homeAssDash" src="https://ha.synshop.net/dashboard-test/0?2" ></iframe>
 
 </body>
