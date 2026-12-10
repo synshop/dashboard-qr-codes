@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="">
+<html lang="en">
 <head>
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type">
-    <meta content="utf-8" http-equiv="refresh">
     <title>SYN Shop Kiosk</title>
+    <meta charset="utf-8" />
     <style media="screen">
 
         body, a {
@@ -23,7 +23,7 @@
             padding: 0;
             display: block;
             float: left;
-            overflow-y: hidden;
+            overflow: hidden;
         }
         h1 {
             font-family: Helvetica,serif;
@@ -31,58 +31,51 @@
         .invert img {
             width: 50%;
         }
-
         #weatherDash {
             width: 48%;
-            height: 510px;
+            height: 580px;
             float: left;
-            overflow-y: hidden;
         }
-        #logoDash {
-            height: 610px;
-            width: 48%;
-            float: left;
-            overflow-y: hidden;
+        #fobbing-events {
+            height: 1900px;
+            width: 48.5%;
+            float: right;
             font-family: Helvetica,serif;
         }
-        #eventDash {
-            width: 45%;
-            float: right;
-            height: 890px;
-            overflow-y: hidden;
+        #hours-qr {
+            width: 48%;
+            float: left;
+            height: 800px;
         }
         #homeAssDash {
-            width: 37%;
-            float: right;
+            width: 39%;
+            float: left;
             height: 570px;
-            overflow-y: hidden;
             padding-right: 8%;
         }
         #flightAwareDash {
-            margin-top: 100px;
-            margin-bottom: 300px;
+            margin-top: -100px;
+            margin-bottom: 87px;
             width: 100%;
             float: right;
             height: 1070px;
-            overflow-y: hidden;
         }
-        #WelcomeDash {
-            margin-top: 200px;
+        #welcome-text {
+            margin-top: -40px;
             margin-bottom: 100px;
             width: 100%;
             float: right;
-            height: 470px;
-            overflow-y: hidden;
+            height: 570px;
         }
     </style>
 </head>
 <body>
-<iframe id="WelcomeDash" src="welcome.html?2" scrolling="no"></iframe>
-<iframe id="flightAwareDash" src="https://flightaware.synshop.net/?2" scrolling="no"></iframe>
-<iframe id="eventDash" src="hours-qr-codes.html?2" scrolling="no"></iframe>
-<iframe id="weatherDash" src="/?2" scrolling="no"></iframe>
-<iframe id="logoDash" src="/member_fobbing/?2" scrolling="no" class="invert"></iframe>
-<iframe id="homeAssDash" src="https://ha.synshop.net/dashboard-test/0?2" ></iframe>
+<iframe title="welcome-text" id="welcome-text" src="./welcome.html?Dec92026" ></iframe>
+<iframe title="flight-aware" id="flightAwareDash" src="https://flightaware.synshop.net/?Dec92026" ></iframe>
+<iframe title="fobbing-and-events" id="fobbing-events" src="/member_fobbing/?Dec92026"  class="invert"></iframe>
+<iframe title="weather" id="weatherDash" src="/?Dec92026" ></iframe>
+<iframe title="hours-qr" id="hours-qr" src="hours-qr-codes.html?Dec92026" ></iframe>
+<iframe title="home-ass" id="homeAssDash" src="https://ha.synshop.net/dashboard-test/0?Dec92026" ></iframe>
 
 </body>
 </html>

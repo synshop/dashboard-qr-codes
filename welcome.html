@@ -3,7 +3,7 @@
 <head>
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type">
-    <meta content="utf-8" http-equiv="refresh">
+    <meta lang="en">
     <title>SYN Shop Kiosk</title>
     <style media="screen">
         body {
@@ -15,11 +15,31 @@
             color:white;
             text-decoration: none;
             border:none;
+            overflow: hidden;
         }
-
+        @keyframes spin {
+            from {transform:rotate(0deg);}
+            to {transform:rotate(360deg);}
+        }
+        #thelogo {
+            animation: spin 520s infinite linear;
+            filter: invert(1.0);
+            position:absolute;
+            left: 25%;
+            top: -30px;
+            height: 150%;
+            z-index: -10;
+            opacity: 15%;
+        }
+        h1 {
+            padding-top: 40px;
+        }
     </style>
 </head>
 <body>
-<h1>Welcome to SYN Shop</h1>
+    
+    <h1>Welcome to SYN Shop</h1>
+    <img class="inner" id="thelogo" src="./logo.svg?cache-bust-Dec-2026" alt="SYN Shop Logo">
+
 </body>
 </html>

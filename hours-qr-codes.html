@@ -12,6 +12,7 @@
       font-family: Helvetica,serif;
       color:white;
       text-decoration: none;
+      overflow: hidden;
     }
     h1 {
       font-family: Helvetica,serif;
@@ -24,39 +25,49 @@
     }
     body .qr  {
       float: left;
-      width: 50%;
+      width: 41%;
+      padding-left: 80px;
+      font-size: 20pt;
     }
-    #hours {
+    body #hours  {
+      float: left;
+      width: 100%;
+      margin-top: -75px;
+      margin-bottom: 45px;
       font-family: Inconsolata, monospace;
       white-space: pre;
-      font-size: 30px;
-      padding-bottom: 120px;
+      font-size: 36px;
     }
-    #hotstuff {
-      padding-top:  40px;
+    #hotStuff {
+      clear: both;
+      padding-top: 26px;
     }
   </style>
 </head>
 <body>
-<h1>Hours</h1>
-<div id="hours">  Monday - Thursday  7:00pm - 10:00pm
-             Friday  6:30pm - 10:00pm
-           Saturday 12:00pm -  5:00pm
-             Sunday CLOSED</div>
+
+  <div id="hours">
+    <h1> Hours</h1> Monday - Thursday  7:00pm  - 10:00pm
+            Friday  6:30pm  - 10:00pm
+          Saturday  12:00pm - 5:00pm
+            Sunday  CLOSED  </div>
 
   <div class="qr">
     <h1>Become a Member</h1>
     <img src="./join.svg" alt="QR Code to https://synshop.org/membership/" />
+    <div>synshop.org/membership</div>
   </div>
 
   <div class="qr">
     <h1>Discord</h1>
-    <img src="./discord.svg" alt="QR Code to https://synshop.org/membership/" />
+    <img src="./discord.svg" alt="QR Code to https://synshop.org/discord/" />
+    <div>synshop.org/discord</div>
+
   </div>
 
-  <div class="qr" id="hotstuff">
-    <h1>Stuff on?</h1>
+    
+  <div id="hotStuff">
+    <h1 >Hot Stuff</h1>
   </div>
-
 </body>
 </html>
