@@ -7,9 +7,9 @@
     <meta charset="utf-8" />
     <style media="screen">
 
-        body, a {
-            padding:0 0 0 0 ;
-            margin:0 0 0 0 ;
+        body, a , iframe{
+            padding: 0 0 0 0;
+            margin: 0 0 0 0;
             background-color: black;
             font-size: 10px;
             font-family: Helvetica,serif;
@@ -18,64 +18,74 @@
             border:none;
         }
         iframe {
-            border: 0;
-            margin: 0px;
-            padding: 0;
             display: block;
-            float: left;
             overflow: hidden;
         }
-        h1 {
-            font-family: Helvetica,serif;
+        
+        #flightAwareDash, #welcome-text {
+            width: 100%;
         }
-        .invert img {
-            width: 50%;
-        }
-        #weatherDash {
-            width: 48%;
-            height: 580px;
-            float: left;
-        }
-        #fobbing-events {
-            height: 1900px;
-            width: 48.5%;
-            float: right;
-            font-family: Helvetica,serif;
-        }
-        #hours-qr {
-            width: 48%;
-            float: left;
-            height: 864px;
-        }
-        #homeAssDash {
-            width: 39%;
-            float: left;
-            height: 700px;
-            padding-right: 8%;
+        #welcome-text {
+            height: 638px;
         }
         #flightAwareDash {
             margin-top: -100px;
-            margin-bottom: 87px;
-            width: 100%;
-            float: right;
+            margin-bottom: 100px;
             height: 1070px;
         }
-        #welcome-text {
-            margin-top: -40px;
-            margin-bottom: 100px;
-            width: 100%;
+
+        #fobbing, #homeAssDash {
             float: right;
-            height: 570px;
+            font-family: Helvetica,serif;
+        }
+        #fobbing {
+            height: 2600px;
+            width: 24%;
+            padding-right: 5%;
+        }
+        #homeAssDash {
+            width: 18%;
+        }
+        #homeAssDash iframe {
+            height: 2000px;
+            width: 100%;
+        }
+        #homeAssDash h1 {
+            font-size: 42pt;
+            margin-top: 21px;
+        }
+        
+        #events , #hours-qr, #weatherDash {
+            width: 45%;
+        }
+        #weatherDash {
+            height: 580px;
+        }
+        #hours-qr {
+            height: 894px;
+        }
+        #events {
+            height: 1200px;
         }
     </style>
 </head>
 <body>
-<iframe title="welcome-text" id="welcome-text" src="./welcome.html?Dec92026" ></iframe>
-<iframe title="flight-aware" id="flightAwareDash" src="https://flightaware-kiosk.synshop.net/?Dec92026" ></iframe>
-<iframe title="fobbing-and-events" id="fobbing-events" src="/member_fobbing/?Dec92026"  class="invert"></iframe>
-<iframe title="weather" id="weatherDash" src="/?Dec92026" ></iframe>
-<iframe title="hours-qr" id="hours-qr" src="hours-qr-codes.html?Dec92026" ></iframe>
-<iframe title="home-ass" id="homeAssDash" src="https://ha.synshop.net/dashboard-test/0?kiosk&Dec92026" ></iframe>
+
+<!-- Top, full width, centered -->
+<iframe title="welcome-text" id="welcome-text" src="./welcome.html?Dec282026" ></iframe>
+<iframe title="flight-aware" id="flightAwareDash" src="https://flightaware-kiosk.synshop.net/?Dec282026" ></iframe>
+
+<!-- right column -->
+<div  id="homeAssDash">
+    <h1>Hot Stuff</h1>
+    <iframe title="home-ass" src="https://ha.synshop.net/dashboard-test/0?kiosk&Dec282026" ></iframe>
+</div>
+<iframe title="fobbing" id="fobbing" src="/member_fobbing/fobbers.php?Dec282026" ></iframe>
+
+<!-- left column --> 
+<iframe title="weather" id="weatherDash" src="/?Dec282026" ></iframe>
+<iframe title="hours-qr" id="hours-qr" src="hours-qr-codes.html?Dec282026" ></iframe>
+<iframe title="events" id="events" src="/member_fobbing/events.php?Dec282026"></iframe>
 
 </body>
 </html>
